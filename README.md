@@ -59,7 +59,7 @@ You can easily combine this patch with the official [VI-Patch](https://github.co
 3. Start the game.
 
 > [!IMPORTANT]
-> - This patch is made for game version **01.002.001** only.
+> - Built and tested on game version **01.002.001**. Other versions are untested, so feel free to try them (you may need to change the `AppVer` attribute in the XML to match your game version).
 > - Enable **only one** character replace patch at a time (do not enable Mandy, Vicky, and Jason simultaneously).
 
 > [!WARNING]
