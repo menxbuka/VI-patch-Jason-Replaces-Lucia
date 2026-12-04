@@ -54,4 +54,28 @@ You can easily combine this patch with the official [VI-Patch](https://github.co
 
 ### Option 2: Standalone
 
-1. Copy `P
+1. Copy `PPSA38500.xml` from this repository to `/data/user/patches/xml_prospero/`.
+2. Turn on **Jason replaces Lucia** in PS Patch System.
+3. Start the game.
+
+> [!IMPORTANT]
+> - This patch is made for game version **01.002.001** only.
+> - Enable **only one** character replace patch at a time (do not enable Mandy, Vicky, and Jason simultaneously).
+
+> [!WARNING]
+> Back up your save files (e.g. via PS5 Save Mounter) before testing experimental model swaps.
+
+---
+
+## Known Issues
+
+- **Voice lines**: Combat, melee, effort, and reaction sounds still use Lucia's voice bank.
+- **Experimental model swap**: Minor animation/rig quirks or mission issues may occur, especially in scenes where both Jason and Lucia appear together.
+
+---
+
+## Credits
+
+- **[ZiZc3 / VI-Patch](https://github.com/ZiZc3/VI-Patch)**: original `Mandy / Vicky replaces Lucia` patch structure and base `PPSA38500.xml`
+- **[PS Patch System](https://github.com/illusionyy/ps-patch-system)** by illusionyy: the patch loader
+- **[SoftCastleCode](https://github.com/SoftCastleCode)**: loaded save support behind the character swap routine
